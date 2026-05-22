@@ -38,7 +38,7 @@ function apresentarNoticias() {
           <p class="descricao-da-noticia">${noticia.descricao}</p>
           <p class="autor-da-noticia">${noticia.autor}</p>
         </section>
-        <a class="botao-do-cartao" heif="./detalhe.html">Ler mais</a>
+        <a class="botao-do-cartao" heif="./detalhe.html?id=${noticia.id}">Ler mais</a>
         `;
         
         container_das_noticias.appendChild(cartao);
