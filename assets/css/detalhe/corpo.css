@@ -32,3 +32,17 @@ main {
     font-style: italic;
     color: #626262;
 }
+
+.painel p:last-child {
+    text-align: right;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+    text-align: right;
+}
+
+a:hover {
+    text-decoration: underline;
+}
